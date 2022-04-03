@@ -15,9 +15,7 @@
 <tr>
 <td>Worlds</td>
 <td>Whitelist - Enabled worlds for SimpleBlockRegen</td>
-<td>
-- mine
-- world
+<td>mine
 </td>
 </tr>
 <tr>
