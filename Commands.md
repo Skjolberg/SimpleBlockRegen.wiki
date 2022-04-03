@@ -9,9 +9,6 @@ Arguments are either mandatory or optional, depending on the character:
 ## Commands:
 
 - sbr reload
-- sbr region set/remove < name >
+- sbr region set/remove <name>
 - sbr bypass
-
-
-#dasasdsa
 
