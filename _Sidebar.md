@@ -1,6 +1,9 @@
-## Hola
-- Hola 
-- Hola 
+## Getting Started
+- Download SimpleBlockRegen
+- Commands
+- Permissions
 
-## Hola
-- Hola 
+## Features
+- BlockList.yml
+- config.yml
+- Regions.yml
