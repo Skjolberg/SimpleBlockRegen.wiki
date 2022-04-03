@@ -9,7 +9,8 @@ Arguments are either mandatory or optional, depending on the character:
 ## Commands:
 
 `- sbr reload`
-Reload the plugin
+<p>Reload the plugin</p>
+
 
 ***
 
