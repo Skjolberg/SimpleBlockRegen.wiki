@@ -1,8 +1,9 @@
-`Mined block
-DIAMOND_ORE:
-  Temporary replacement
-  replace_block: COBBLESTONE
-  Drops mined items directly into the inventory
+`
+<p>Mined block
+<p>DIAMOND_ORE:
+  <p>Temporary replacement
+  <p>replace_block: COBBLESTONE
+  <p>Drops mined items directly into the inventory
   drop_inventory: true
   Drops items as it would naturally, the option to set custom rewards would not work with this feature enabled of course.
   drop_naturally: true
