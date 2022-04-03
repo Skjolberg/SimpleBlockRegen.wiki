@@ -9,6 +9,9 @@ Arguments are either mandatory or optional, depending on the character:
 ## Commands:
 
 `- sbr reload`
+Reload the plugin
 `- sbr region set/remove <name>`
+Establish a region
 `- sbr bypass`
+Ignore regions created by SimpleBlockRegion, i.e. you can break any block in that region.
 
