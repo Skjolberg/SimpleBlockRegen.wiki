@@ -1,4 +1,4 @@
-# Mined block
+`Mined block
 DIAMOND_ORE:
   Temporary replacement
   replace_block: COBBLESTONE
@@ -12,5 +12,6 @@ DIAMOND_ORE:
   reward: DIAMOND
   Minimum and maximum amount to be given at random
   min: 1
-  max: 4
+  max: 4`
+
   
