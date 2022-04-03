@@ -10,6 +10,9 @@ Arguments are either mandatory or optional, depending on the character:
 
 `- sbr reload`
 Reload the plugin
+
+***
+
 `- sbr region set/remove <name>`
 Establish a region
 `- sbr bypass`
