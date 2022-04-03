@@ -1,5 +1,9 @@
 Here I will show how to make 2 configurations thanks to WorldGuard.
 
+
+
+
+
 If you want to make a zone in any world (for example your main world supposedly called "world") you can do the following:
 
 
