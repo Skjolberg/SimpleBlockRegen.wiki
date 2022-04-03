@@ -12,3 +12,6 @@ SimpleBlockRegen is all configurable and contains features such as those discuss
 - [x] Delay for mined block regeneration.
 - [x] Minimum and maximum amount of custom items to be dropped.
 - [x] Required tools (MMOItems or Vanilla), you can also modify the name of these tools so that when they appear in the message that you need (x) tool for mining.
+
+
+And more features!
