@@ -1,7 +1,7 @@
 SimpleBlockRegen is all configurable and contains features such as those discussed below:
 
 
-[X] Enable SimpleBlockRegen per world.
+- [x] Enable SimpleBlockRegen per world.
 - Allows only the blocks you specify in a particular world to be broken.
 - Enable or disable the ability to break blocks in a region created by SimpleBlockRegen.
 - Compatibility with WorldGuard and WorldEdit.
