@@ -10,5 +10,5 @@
 - Regions.yml
 
 ## Modes of use
-- No dependencies
+- Without dependencies
 - WorldGuard
