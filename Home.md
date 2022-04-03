@@ -1,0 +1,1 @@
+This is the SimpleBlockRegen Wiki where you can get information about the plugin, everything you need is here.
