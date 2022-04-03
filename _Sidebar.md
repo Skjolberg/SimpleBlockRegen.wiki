@@ -1,14 +1,14 @@
 ## Getting Started
 
-- Download SimpleBlockRegen
-- Commands
-- Permissions
+- [Download SimpleBlockRegen](https://github.com/Skjolberg/SimpleBlockRegenPlugin/wiki/Download-SimpleBlockRegen)
+- [Commands](https://github.com/Skjolberg/SimpleBlockRegenPlugin/wiki/Commands)
+- [Permissions](https://github.com/Skjolberg/SimpleBlockRegenPlugin/wiki/Permissions)
 
 ## Features
-- BlockList.yml
-- config.yml
-- Regions.yml
+- [BlockList.yml](https://github.com/Skjolberg/SimpleBlockRegenPlugin/wiki/BlockList.yml)
+- [config.yml](https://github.com/Skjolberg/SimpleBlockRegenPlugin/wiki/config.yml)
+- [Regions.yml](https://github.com/Skjolberg/SimpleBlockRegenPlugin/wiki/Regions.yml)
 
 ## Modes of use
-- Without dependencies
-- WorldGuard
+- [Without dependencies](https://github.com/Skjolberg/SimpleBlockRegenPlugin/wiki/Without-dependencies)
+- [WorldGuard](https://github.com/Skjolberg/SimpleBlockRegenPlugin/wiki/WorldGuard)
