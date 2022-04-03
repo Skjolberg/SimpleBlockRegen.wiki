@@ -8,3 +8,7 @@
 - BlockList.yml
 - config.yml
 - Regions.yml
+
+## Modes of use
+- No dependencies
+- WorldGuard
