@@ -4,8 +4,8 @@ It is as simple as for MMOitems you enter the tool TYPE and followed with ";" yo
 
 In case of using Vanilla tools you can add only the tool or put followed by ";" any name that will be shown in the message that shows the user when needing a tool.
 
-![MMOItems](https://i.gyazo.com/b470270fbe443157193f99176682a184.png)
-![Vanilla](https://i.gyazo.com/222632eb92a77f4c036bfcc075367491.png)
+![MMOItems](https://shibacraft.net/img/SimpleBlockRegen/MMOItems.png)
+![Vanilla](https://shibacraft.net/img/SimpleBlockRegen/Vanilla.png)
 
 
 
