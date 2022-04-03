@@ -27,14 +27,17 @@
 <td>If you want to cancel all the other broken blocks created in the SimpleBlockRegen region. It is normal to have this function set to true</td>
 <td>[TRUE]</td>
 </tr>
+<tr>
 <td>WorldGuard</td>
 <td>Will respect WorldGuard protected areas</td>
 <td>[TRUE]</td>
 </tr>
+<tr>
 <td>Regions</td>
 <td>Enabling regions created by SimpleBlockRegen (WorldGuard Required)</td>
 <td>[TRUE]</td>
 </tr>
+<tr>
 <td>MMOItems</td>
 <td>Enable only if MMOItems is used and you use MMOItems tools, otherwise disable it</td>
 <td>[FALSE]</td>
