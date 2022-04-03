@@ -11,11 +11,13 @@ Arguments are either mandatory or optional, depending on the character:
 `- sbr reload`
 <p>Reload the plugin</p>
 
-
 ***
 
 `- sbr region set/remove <name>`
-Establish a region
+<p>Establish a region</p>
+
+***
+
 `- sbr bypass`
-Ignore regions created by SimpleBlockRegion, i.e. you can break any block in that region.
+<p>Ignore regions created by SimpleBlockRegion, i.e. you can break any block in that region.</p>
 
