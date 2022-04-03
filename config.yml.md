@@ -15,7 +15,10 @@
 <tr>
 <td>Worlds</td>
 <td>Whitelist - Enabled worlds for SimpleBlockRegen</td>
-<td>- mine - world</td>
+<td>
+- mine 
+- world
+</td>
 </tr>
 <tr>
 <td>Disable-Other-Break</td>
