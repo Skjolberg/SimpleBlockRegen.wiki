@@ -41,6 +41,11 @@
 <td>TRUE</td>
 </tr>
 <tr>
+<td>ProtectionStones</td>
+<td>Will respect ProtectionStones protected areas. ProtectionStones is based on WorldGuard, which means that if WorldGuard is set to "true" then the ProtectionStones option will "true" always. In case WorldGuard is "false", you can toggle this option between "false" and "true".</td>
+<td>FALSE</td>
+</tr>
+<tr>
 <td>MMOItems</td>
 <td>Enable only if MMOItems is used and you use MMOItems tools, otherwise disable it</td>
 <td>FALSE</td>
