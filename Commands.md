@@ -18,6 +18,21 @@ Arguments are either mandatory or optional, depending on the character:
 
 ***
 
-`- sbr bypass`
-<p>Ignore regions created by SimpleBlockRegion, i.e. you can break any block in that region.</p>
+`- sbr stats total`
+<p>Gets the total number of mined blocks in regions where SBR operates.</p>
+
+***
+
+`- sbr purge blocks <`
+<p>Delete old blocks from storage that are no longer in BlockList.yml</p>
+
+***
+
+`- sbr purge players <days> <`
+<p>Delete the data of players who have not logged in for (x) days.</p>
+
+***
+
+`- sbr terminate <`
+<p>Complete the current block regeneration.</p>
 
