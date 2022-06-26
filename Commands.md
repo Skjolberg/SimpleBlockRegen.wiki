@@ -18,6 +18,11 @@ Arguments are either mandatory or optional, depending on the character:
 
 ***
 
+`- sbr bypass`
+<p>Allows you to break and place blocks in a region. (If a block is regenerating and is removed, it is deleted from the regeneration.</p>
+
+***
+
 `- sbr stats total`
 <p>Gets the total number of mined blocks in regions where SBR operates.</p>
 
