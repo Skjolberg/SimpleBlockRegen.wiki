@@ -16,11 +16,11 @@ Worlds:
 # This feature allows you to not depend on any plugins other than SimpleBlockRegen
 # It will only depend on the enabled worlds, if you enable this option you must have a dedicated world for mining only.
 # The breakable blocks will be the ones in BlockList.yml
-Disable-Other-Break: false
+Disable-Other-Break: true
 
 # If you want to cancel all the other broken blocks created in the SimpleBlockRegen region
 # It is normal to have this function set to true
-Disable-Other-Break-Region: true
+Disable-Other-Break-Region: false
 
 #########
 # Hooks #
