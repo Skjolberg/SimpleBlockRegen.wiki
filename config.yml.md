@@ -1,3 +1,4 @@
+```
 ###########
 # General #
 ###########
@@ -63,3 +64,4 @@ ProtectionStones: false
 
 # Enable only if MMOItems is used and you use MMOItems tools, otherwise disable it
 MMOItems: false
+```
