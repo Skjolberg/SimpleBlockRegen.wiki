@@ -23,16 +23,16 @@ Arguments are either mandatory or optional, depending on the character:
 
 ***
 
-`- sbr purge blocks <`
+`- sbr purge blocks`
 <p>Delete old blocks from storage that are no longer in BlockList.yml</p>
 
 ***
 
-`- sbr purge players <days> <`
+`- sbr purge players <days>`
 <p>Delete the data of players who have not logged in for (x) days.</p>
 
 ***
 
-`- sbr terminate <`
+`- sbr terminate`
 <p>Complete the current block regeneration.</p>
 
