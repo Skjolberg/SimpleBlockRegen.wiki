@@ -29,22 +29,23 @@ DIAMOND_ORE:
     - <green>Description
   # These options will only work if drop-naturally is false.
   custom-drop:
-    # [OPTIONAL] Item that is dropped when the block is mined. If you do not want to give reward, simply do not set this
-    # value or set it to empty.
+    # [OPTIONAL] Item that is dropped when the block is mined. If you do not want to give reward, simply do not set 
+    # this value or set it to empty.
     reward: DIAMOND
     # Minimum and maximum amount to be given at random. If there is no reward set, these values will be ignored.
     min: 1
     max: 4
-    # [OPTIONAL] Experience the player will receive. The player can receive 2 types of experience, experience as such or experience
-    # in levels. If the type is null, you will receive no experience.
+    # [OPTIONAL] Experience the player will receive. The player can receive 2 types of experience, experience as such 
+    # or experience in levels. If the type is null, you will receive no experience.
     # Type: exp|lvl
     exp:
       type: exp
       amount: 7
-  # [OPTIONAL] Tool for mining | This configuration can be used by the Vanilla or MMOItems tools. (See Vanilla example below)
+  # [OPTIONAL] Tool for mining | This configuration can be used by the Vanilla or MMOItems tools. (See Vanilla 
+  # example below)
   # In case of using MMOItems, you must specify the "TYPE" first and then the "ID" as shown in this example
-  # In case of using Vanilla tools, you can put the name of the tool only or put another value as in the example which
-  # would be the name to rename. It can also be broken by hand with "HAND"
+  # In case of using Vanilla tools, you can put the name of the tool only or put another value as in the example 
+  # which would be the name to rename. It can also be broken by hand with "HAND"
   tool-required:
     mmoitems:
       - TOOL;STEEL_PICKAXE
