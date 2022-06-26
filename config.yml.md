@@ -5,7 +5,7 @@
 
 # It does not consume server resources, it is only started at server startup, once the server is started this is 
 # ignored.
-**Check-Updates**: true
+Check-Updates: true
 
 # Do not change this value unless you know what you are doing.
 # LOWEST, LOW, NORMAL, HIGH, HIGHEST, MONITOR
