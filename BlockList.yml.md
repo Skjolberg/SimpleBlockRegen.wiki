@@ -51,9 +51,9 @@ DIAMOND_ORE:
       - TOOL;STEEL_PICKAXE
       - SWORD;STORN_SWORD
       - HAND
-  # [OPTIONAL] Execute commands per mined block. If you don't want to use this option, delete it or type [] after ":".
-  # You can execute the commands as Console, Player and OP. Using commands as OP can be risky, so it is recommended to
-  # use the console or player to a greater extent.
+  # [OPTIONAL] Execute commands per mined block. If you don't want to use this option, delete it or type [] after ":"
+  # You can execute the commands as Console, Player and OP. Using commands as OP can be risky, so it is recommended 
+  # to use the console or player to a greater extent.
   commands:
     - '[CONSOLE] eco give %player% 15000'
     - '[PLAYER] help'
