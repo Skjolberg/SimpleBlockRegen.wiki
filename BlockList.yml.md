@@ -7,6 +7,18 @@ In case of using Vanilla tools you can add only the tool or put followed by ";" 
 ![MMOItems](https://shibacraft.net/img/SimpleBlockRegen/MMOItems2.png)
 ![Vanilla](https://shibacraft.net/img/SimpleBlockRegen/Vanilla2.png)
 
+```
+NETHER_WART:
+  replace-block: AIR
+  delay: 50
+  custom-drop:
+    reward: NETHER_WART
+    min: 32
+    max: 64
+  tool-required:
+    default:
+      - HAND
+```
 
 
   
