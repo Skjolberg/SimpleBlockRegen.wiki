@@ -4,10 +4,96 @@ It is as simple as for MMOitems you enter the tool TYPE and followed with ";" yo
 
 In case of using Vanilla tools you can add only the tool or put followed by ";" any name that will be shown in the message that shows the user when needing a tool.
 
-![MMOItems](https://shibacraft.net/img/SimpleBlockRegen/MMOItems2.png)
-![Vanilla](https://shibacraft.net/img/SimpleBlockRegen/Vanilla2.png)
-
 ```
+##############
+## MMOItems ##
+##############
+
+# Mined block
+DIAMOND_ORE:
+  # [REQUIRED] Temporary replacement
+  replace-block: STONE
+  # [REQUIRED] Time to wait until the mined block is replenished again (seconds)
+  delay: 200
+  # [OPTIONAL] Drops mined items directly into the inventory
+  drop-inventory: true
+  # Drops items as it would naturally, the option to set custom rewards would not work with this feature enabled of
+  # course. If you enable this option then you can leave the delay, reward and min/max as they are or simply
+  # remove them to have less text.
+  drop-naturally: true
+  # [OPTIONAL]
+  display-name: <gradient:#5e4fa2:#f79459:red><b>Gradient Name
+  # [OPTIONAL]
+  lore:
+    - <red>This is a
+    - <green>Description
+  # These options will only work if drop-naturally is false.
+  custom-drop:
+    # [OPTIONAL] Item that is dropped when the block is mined. If you do not want to give reward, simply do not set this
+    # value or set it to empty.
+    reward: DIAMOND
+    # Minimum and maximum amount to be given at random. If there is no reward set, these values will be ignored.
+    min: 1
+    max: 4
+    # [OPTIONAL] Experience the player will receive. The player can receive 2 types of experience, experience as such or experience
+    # in levels. If the type is null, you will receive no experience.
+    # Type: exp|lvl
+    exp:
+      type: exp
+      amount: 7
+  # [OPTIONAL] Tool for mining | This configuration can be used by the Vanilla or MMOItems tools. (See Vanilla example below)
+  # In case of using MMOItems, you must specify the "TYPE" first and then the "ID" as shown in this example
+  # In case of using Vanilla tools, you can put the name of the tool only or put another value as in the example which
+  # would be the name to rename. It can also be broken by hand with "HAND"
+  tool-required:
+    mmoitems:
+      - TOOL;STEEL_PICKAXE
+      - SWORD;STORN_SWORD
+      - HAND
+  # [OPTIONAL] Execute commands per mined block. If you don't want to use this option, delete it or type [] after ":".
+  # You can execute the commands as Console, Player and OP. Using commands as OP can be risky, so it is recommended to
+  # use the console or player to a greater extent.
+  commands:
+    - '[CONSOLE] eco give %player% 15000'
+    - '[PLAYER] help'
+    - '[OP] eco give %player% 15000'
+
+##############
+## Vanilla ###
+##############
+
+GOLD_ORE:
+  replace-block: BRICKS
+  drop-inventory: false
+  drop-naturally: true
+  delay: 100
+  display-name: null
+  lore: []
+  custom-drop:
+    reward: ""
+    min: 1
+    max: 4
+    exp:
+      type: lvl
+      amount: 2
+  tool-required:
+    default:
+      - NETHERITE_PICKAXE;Netherite Pickaxe
+      - IRON_PICKAXE
+      - HAND
+  commands:
+    - '[CONSOLE] eco give %player% 15000'
+    - '[PLAYER] help'
+    - '[OP] eco give %player% 15000'
+
+COAL_ORE:
+  replace-block: DIORITE
+  drop-naturally: true
+  delay: 50
+  tool-required:
+    default:
+      - HAND
+
 NETHER_WART:
   replace-block: AIR
   delay: 50
