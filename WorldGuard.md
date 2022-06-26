@@ -39,9 +39,11 @@ Regions: false
 ProtectionStones: false
 ```
 
+
 This has a problem and that is that it allows to break in any WorldGuard zone the blocks of BlockList.yml
 
 So the solution to this is to enable the regions in the config and tolerate WorldGuard, this would allow to only mine the blocks of BlockList.yml in the regions created by SimpleBlockRegen.
+
 
 ```
 ###########
