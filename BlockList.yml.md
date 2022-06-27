@@ -21,6 +21,18 @@ DIAMOND_ORE:
   # course. If you enable this option then you can leave the delay, reward and min/max as they are or simply
   # remove them to have less text.
   drop-naturally: true
+  # [OPTIONAL] The particles that can be used are listed on the following website.
+  # https://jd.papermc.io/paper/1.16/org/bukkit/Particle.html
+  # The amount if not specified will always be 500.
+  particle:
+    name: CRIMSON_SPORE
+    amount: 1000
+  # [OPTIONAL] The sound that can be used are listed on the following website.
+  # https://jd.papermc.io/paper/1.16/org/bukkit/Sound.html
+  # The volume if not specified will always be 1.0. Range: 0.0 -> 1.0
+  sound:
+    name: ITEM_BOTTLE_FILL
+    volume: 1.0
   # [OPTIONAL]
   display-name: <gradient:#5e4fa2:#f79459:red><b>Gradient Name
   # [OPTIONAL]
@@ -91,6 +103,8 @@ COAL_ORE:
   replace-block: DIORITE
   drop-naturally: true
   delay: 50
+  particle:
+    name: TOTEM
   tool-required:
     default:
       - HAND
@@ -98,6 +112,8 @@ COAL_ORE:
 NETHER_WART:
   replace-block: AIR
   delay: 50
+  sound:
+    name: ITEM_BOTTLE_FILL
   custom-drop:
     reward: NETHER_WART
     min: 32
