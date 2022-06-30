@@ -6,7 +6,7 @@
 
 ## Features
 - [BlockList.yml](https://github.com/Skjolberg/SimpleBlockRegenPlugin/wiki/BlockList.yml)
-- [config.yml](https://github.com/Skjolberg/SimpleBlockRegenPlugin/wiki/config.yml)
+- [Config.yml](https://github.com/Skjolberg/SimpleBlockRegenPlugin/wiki/config.yml)
 - [Regions.json](https://github.com/Skjolberg/SimpleBlockRegenPlugin/wiki/Regions.json)
 
 ## Modes of use
