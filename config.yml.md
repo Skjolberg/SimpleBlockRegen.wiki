@@ -3,8 +3,7 @@
 # General #
 ###########
 
-# It does not consume server resources, it is only started at server startup, once the server is started this is 
-# ignored.
+# It does not consume server resources, it is only started at server startup, once the server is started this is ignored.
 Check-Updates: true
 
 # Do not change this value unless you know what you are doing.
@@ -18,8 +17,7 @@ Worlds:
   - world
 
 # This feature allows you to not depend on any plugins other than SimpleBlockRegen
-# It will only depend on the enabled worlds, if you enable this option you must have a dedicated world for mining 
-# only.
+# It will only depend on the enabled worlds, if you enable this option you must have a dedicated world for mining only.
 # The breakable blocks will be the ones in BlockList.yml
 Disable-Other-Break: false
 
@@ -59,11 +57,14 @@ WorldGuard: true
 # SimpleBlockRegen region. You can omit this with /sbr bypass
 Regions: true
 
-# Will respect ProtectionStones protected areas. ProtectionStones is based on WorldGuard, which means that if 
-# WorldGuard is set to "true" then the ProtectionStones option will "true" always. In case WorldGuard is "false", 
-# you can toggle this option between "false" and "true".
+# Will respect ProtectionStones protected areas. ProtectionStones is based on WorldGuard, which means that if WorldGuard
+# is set to "true" then the ProtectionStones option will "true" always. In case WorldGuard is "false", you can toggle this
+# option between "false" and "true".
 ProtectionStones: false
 
 # Enable only if MMOItems is used and you use MMOItems tools, otherwise disable it
 MMOItems: false
+
+# Allow or disallow regeneration of BlockList blocks in GriefDefender claims.
+GriefDefender: true
 ```
