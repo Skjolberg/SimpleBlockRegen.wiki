@@ -64,7 +64,4 @@ ProtectionStones: false
 
 # Enable only if MMOItems is used and you use MMOItems tools, otherwise disable it
 MMOItems: false
-
-# Allow or disallow regeneration of BlockList blocks in GriefDefender claims.
-GriefDefender: true
 ```
