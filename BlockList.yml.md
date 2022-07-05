@@ -34,38 +34,37 @@ DIAMOND_ORE:
     name: ITEM_BOTTLE_FILL
     volume: 1.0
   # [OPTIONAL]
-  display-name: <gradient:#5e4fa2:#f79459:red><b>Gradient Name
+  display-name: "&a&lRocky"
   # [OPTIONAL]
   lore:
-    - <red>This is a
-    - <green>Description
+    - "&cThis is a"
+    - "&aDescription"
   # These options will only work if drop-naturally is false.
   custom-drop:
-    # [OPTIONAL] Item that is dropped when the block is mined. If you do not want to give reward, simply do not set 
-    # this value or set it to empty.
+    # [OPTIONAL] Item that is dropped when the block is mined. If you do not want to give reward, simply do not set this
+    # value or set it to empty.
     reward: DIAMOND
     # Minimum and maximum amount to be given at random. If there is no reward set, these values will be ignored.
     min: 1
     max: 4
-    # [OPTIONAL] Experience the player will receive. The player can receive 2 types of experience, experience as such 
-    # or experience in levels. If the type is null, you will receive no experience.
+    # [OPTIONAL] Experience the player will receive. The player can receive 2 types of experience, experience as such or experience
+    # in levels. If the type is null, you will receive no experience.
     # Type: exp|lvl
     exp:
       type: exp
       amount: 7
-  # [OPTIONAL] Tool for mining | This configuration can be used by the Vanilla or MMOItems tools. (See Vanilla 
-  # example below)
+  # [OPTIONAL] Tool for mining | This configuration can be used by the Vanilla or MMOItems tools. (See Vanilla example below)
   # In case of using MMOItems, you must specify the "TYPE" first and then the "ID" as shown in this example
-  # In case of using Vanilla tools, you can put the name of the tool only or put another value as in the example 
-  # which would be the name to rename. It can also be broken by hand with "HAND"
+  # In case of using Vanilla tools, you can put the name of the tool only or put another value as in the example which
+  # would be the name to rename. It can also be broken by hand with "HAND"
   tool-required:
     mmoitems:
       - TOOL;STEEL_PICKAXE
       - SWORD;STORN_SWORD
       - HAND
-  # [OPTIONAL] Execute commands per mined block. If you don't want to use this option, delete it or type [] after ":"
-  # You can execute the commands as Console, Player and OP. Using commands as OP can be risky, so it is recommended 
-  # to use the console or player to a greater extent.
+  # [OPTIONAL] Execute commands per mined block. If you don't want to use this option, delete it or type [] after ":".
+  # You can execute the commands as Console, Player and OP. Using commands as OP can be risky, so it is recommended to
+  # use the console or player to a greater extent.
   commands:
     - '[CONSOLE] eco give %player% 15000'
     - '[PLAYER] help'
@@ -80,7 +79,7 @@ GOLD_ORE:
   drop-inventory: false
   drop-naturally: true
   delay: 100
-  display-name: null
+  display-name: ""
   lore: []
   custom-drop:
     reward: ""
@@ -113,7 +112,7 @@ NETHER_WART:
   replace-block: AIR
   delay: 50
   sound:
-    name: ITEM_BOTTLE_FILL
+    name: ENTITY_ZOMBIFIED_PIGLIN_DEATH
   custom-drop:
     reward: NETHER_WART
     min: 32
