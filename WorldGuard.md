@@ -27,6 +27,7 @@ Disable-Other-Break-Region: false
 #########
 
 # Will respect WorldGuard protected areas
+# If true, blocks in BlockList.yml can be mined in WorldGuard regions (This has nothing to do with SBR regions)
 WorldGuard: false
 
 # Enabling regions created by SimpleBlockRegen. This automatically prevents blocks from being placed in a
@@ -68,7 +69,8 @@ Disable-Other-Break-Region: true
 #########
 
 # Will respect WorldGuard protected areas
-WorldGuard: true
+# If true, blocks in BlockList.yml can be mined in WorldGuard regions (This has nothing to do with SBR regions)
+WorldGuard: false
 
 # Enabling regions created by SimpleBlockRegen. This automatically prevents blocks from being placed in a
 # SimpleBlockRegen region. You can omit this with /sbr bypass
