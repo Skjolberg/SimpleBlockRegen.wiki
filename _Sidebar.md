@@ -11,4 +11,4 @@
 
 ## Modes of use
 - [Without dependencies](https://github.com/Skjolberg/SimpleBlockRegenPlugin/wiki/Without-dependencies)
-- [WorldGuard](https://github.com/Skjolberg/SimpleBlockRegenPlugin/wiki/WorldGuard)
+- [WorldGuard/WorldEdit](https://github.com/Skjolberg/SimpleBlockRegenPlugin/wiki/WorldGuard)
