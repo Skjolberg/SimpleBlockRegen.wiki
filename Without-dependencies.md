@@ -1,3 +1,5 @@
+If you don't have WorldEdit on your server, no problem, SBR creates regions on its own. In case you want an SBR-only world without regions, you can do the following:
+
 This way does not require dependencies like WorldGuard or any other protection plugin, but it does require a dedicated world for SimpleBlockRegen.
 
 Let's say the world is called "mine" and you want to create an automatic mine in this world and only SimpleBlockRegen works in it.
