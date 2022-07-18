@@ -47,8 +47,8 @@ DIAMOND_ORE:
     # Minimum and maximum amount to be given at random. If there is no reward set, these values will be ignored.
     min: 1
     max: 4
-    # [OPTIONAL] Experience the player will receive. The player can receive 2 types of experience, experience as such or experience
-    # in levels. If the type is null, you will receive no experience.
+    # [OPTIONAL] Experience the player will receive. The player can receive 2 types of experience, experience as such or 
+    # experience in levels. If the type is null, you will receive no experience.
     # Type: exp|lvl
     exp:
       type: exp
@@ -69,6 +69,8 @@ DIAMOND_ORE:
     - '[CONSOLE] eco give %player% 15000'
     - '[PLAYER] help'
     - '[OP] eco give %player% 15000'
+  regions:
+    - test
 
 ##############
 ## Vanilla ###
