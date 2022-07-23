@@ -14,6 +14,7 @@ DIAMOND_ORE:
   # [REQUIRED] Temporary replacement
   replace-block: STONE
   # [OPTIONAL] If not set, the default will be "DEFAULT"
+  # Random o default regeneration
   # Mode: RANDOM / DEFAULT
   mode: RANDOM
   # [REQUIRED] Time to wait until the mined block is replenished again (seconds)
