@@ -23,6 +23,10 @@ Worlds:
 # Maximum blocks to be regenerated per second
 MaxBlocksPerTick: 2
 
+# This allows custom event hooks like GriefPrevention, Towny... to always be enabled in case you want to enable such a
+# plugin at any time. Otherwise, they will not be registered unless you set the hook to true at server startup.
+HooksEvents-AlwaysRegistered: false
+
 ###########
 # Storage #
 ###########
@@ -64,8 +68,7 @@ Disable-Other-Break-Region: true
 # Hooks #
 #########
 
-# Will respect WorldGuard protected areas
-# If true, blocks in BlockList.yml can be mined in WorldGuard regions (This has nothing to do with SBR regions)
+# true: blocks in BlockList.yml can be mined in WorldGuard regions (This has nothing to do with SBR regions)
 WorldGuard: false
 
 # Will respect ProtectionStones protected areas. ProtectionStones is based on WorldGuard, which means that if WorldGuard
@@ -84,6 +87,7 @@ GriefPrevention: false
 # Only enable it if you use the SBR regions in GriefDefender claims, this gives priority to the regions
 GriefDefender: false
 
-# Enable this if you use SBR regions in Towny's
+# Enable this if you use SBR regions in Towny's. Towny has a custom event, you need to restart the server to enable it.
+# This is to avoid logging events that are not going to be used
 Towny: false
 ```
