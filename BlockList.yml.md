@@ -13,8 +13,15 @@ In case of using Vanilla tools you can add only the tool or put followed by ";" 
 DIAMOND_ORE:
   # [REQUIRED] Temporary replacement
   replace-block: STONE
+  # [OPTIONAL] If not set, the default will be "DEFAULT"
+  # Mode: RANDOM / DEFAULT
+  mode: RANDOM
   # [REQUIRED] Time to wait until the mined block is replenished again (seconds)
   delay: 200
+  # [REQUIRED/OPTIONAL] Depending on the mode of use it is required or optional. If you use random regeneration,
+  # you need to set a time to remove.
+  # The amount of time to wait before regenerating the block back to a random location when it is not mined
+  timeToRemove: 300
   # [OPTIONAL] Drops mined items directly into the inventory
   drop-inventory: true
   # Drops items as it would naturally, the option to set custom rewards would not work with this feature enabled of
@@ -47,9 +54,9 @@ DIAMOND_ORE:
     # Minimum and maximum amount to be given at random. If there is no reward set, these values will be ignored.
     min: 1
     max: 4
-    # [OPTIONAL] Experience the player will receive. The player can receive 2 types of experience, experience as such or 
-    # experience in levels. If the type is null, you will receive no experience.
-    # Type: exp|lvl
+    # [OPTIONAL] Experience the player will receive. The player can receive 2 types of experience, experience as such or experience
+    # in levels. If the type is null, you will receive no experience.
+    # Type: exp / lvl
     exp:
       type: exp
       amount: 7
@@ -78,9 +85,11 @@ DIAMOND_ORE:
 
 GOLD_ORE:
   replace-block: BRICKS
+  mode: RANDOM
   drop-inventory: false
   drop-naturally: true
   delay: 100
+  timeToRemove: 500
   display-name: ""
   lore: []
   custom-drop:
