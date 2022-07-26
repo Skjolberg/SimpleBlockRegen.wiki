@@ -13,8 +13,22 @@ Arguments are required or optional, depending on the character:
 
 ***
 
-`- sbr region set/remove <name>`
+`- sbr region set/remove <region>`
 <p>Establish a region</p>
+
+***
+
+`- sbr region list <page>`
+<p>Displays existing regions</p>
+
+***
+
+`- sbr region mode <mode> <region>`
+<p>Sets the mode of the region</p>
+<p>* DEFAULT: All blocks in BlockList.yml will be mined in the region</p>
+<p>* WHITELIS: Only added blocks can be mined</p>
+<p>* BLACKLIST: Blocks on this list may not be mined</p>
+To add or remove blocks you can use a wooden mallet to hit the blocks in the region.
 
 ***
 
