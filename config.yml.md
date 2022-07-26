@@ -1,4 +1,4 @@
-```
+```yaml
 ###########
 # General #
 ###########
@@ -25,7 +25,7 @@ MaxBlocksPerTick: 2
 
 # This allows custom event hooks like GriefPrevention, Towny... to always be enabled in case you want to enable such a
 # plugin at any time. Otherwise, they will not be registered unless you set the hook to true at server startup.
-HooksEvents-AlwaysRegistered: false
+HooksEventsAlwaysRegistered: false
 
 ###########
 # Storage #
@@ -50,6 +50,9 @@ SQLite:
 ###########
 # Regions #
 ###########
+
+# Number of rows each page will contain when listing regions (/sbr region list)
+ListRows: 8
 
 # If WorldEdit is not available, the SBR API will be used
 # This should only be set to false if you use SBR on a dedicated mining world with Disable-Other-Break set to true
