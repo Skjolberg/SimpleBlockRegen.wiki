@@ -28,7 +28,7 @@ Arguments are required or optional, depending on the character:
 <p>* DEFAULT: All blocks in BlockList.yml will be mined in the region</p>
 <p>* WHITELIS: Only added blocks can be mined</p>
 <p>* BLACKLIST: Blocks on this list may not be mined</p>
-To add or remove blocks you can use a wooden mallet to hit the blocks in the region.
+To add or remove blocks you can use a wooden shovel to hit the blocks in the region.
 
 ***
 
