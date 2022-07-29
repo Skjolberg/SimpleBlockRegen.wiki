@@ -29,6 +29,12 @@ DIAMOND_ORE:
   # course. If you enable this option then you can leave the delay, reward and min/max as they are or simply
   # remove them to have less text.
   drop-naturally: true
+  # [OPTIONAL] Enchantments and levels needed to mine a block. The IDs of the enchantments can be found in the following
+  # link, the IDs change to the usual ones, which read carefully before putting any minecraft ID.
+  # https://jd.papermc.io/paper/1.16/org/bukkit/enchantments/Enchantment.html
+  enchantments:
+    - unbreaking;3
+    - fortune;3
   # [OPTIONAL] The particles that can be used are listed on the following website.
   # https://jd.papermc.io/paper/1.16/org/bukkit/Particle.html
   # The amount if not specified will always be 500.
@@ -61,6 +67,8 @@ DIAMOND_ORE:
     exp:
       type: exp
       amount: 7
+    # [OPTIONAL] Durability that will subtract from current
+    durability: 1
   # [OPTIONAL] Tool for mining | This configuration can be used by the Vanilla or MMOItems tools. (See Vanilla example below)
   # In case of using MMOItems, you must specify the "TYPE" first and then the "ID" as shown in this example
   # In case of using Vanilla tools, you can put the name of the tool only or put another value as in the example which
@@ -121,12 +129,15 @@ COAL_ORE:
 NETHER_WART:
   replace-block: AIR
   delay: 50
+  enchantments:
+    - mending;1
   sound:
     name: ENTITY_ZOMBIFIED_PIGLIN_DEATH
   custom-drop:
     reward: NETHER_WART
     min: 32
     max: 64
+    durability: 3
   tool-required:
     default:
       - HAND
