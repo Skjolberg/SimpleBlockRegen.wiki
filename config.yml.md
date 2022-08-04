@@ -80,10 +80,8 @@ WorldGuard: false
 # Enable only if MMOItems is used and you use MMOItems tools, otherwise disable it
 MMOItems: false
 
-# Set to true if using SBR regions in GriefPrevention claims, this gives priority to the regions
-# To toggle between true or false you need to restart the server with true or have HooksEventsAlwaysRegistered enabled.
-# GriefPrevention uses its own events and they are not logged unless this option is set to true before
-# starting the server.
+# Set to true if using SBR regions in GriefPrevention claims. GriefPrevention has a custom event, to toggle between 
+# true or false you need to restart the server with true or have HooksEventsAlwaysRegistered enabled.
 # This is to avoid logging events that are not going to be used
 GriefPrevention: false
 
