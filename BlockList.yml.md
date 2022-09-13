@@ -13,6 +13,8 @@ In case of using Vanilla tools you can add only the tool or put followed by ";" 
 DIAMOND_ORE:
   # [REQUIRED] Temporary replacement
   replace-block: STONE
+  # [OPTIONAL] Permission required
+  permission: sbr.user
   # [OPTIONAL] If not set, the default will be "DEFAULT"
   # Random o default regeneration
   # Mode: RANDOM / DEFAULT
@@ -35,12 +37,20 @@ DIAMOND_ORE:
   enchantments:
     - unbreaking;3
     - fortune;3
-  # [OPTIONAL] The particles that can be used are listed on the following website.
-  # https://jd.papermc.io/paper/1.16/org/bukkit/Particle.html
+  # [OPTIONAL] Particles depend on each version, there are versions like 1.8 that do not have certain particles that
+  # 1.13+ versions have.
+  # Particles: https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/Particle.html
   # The amount if not specified will always be 500.
+  # The speed if not specified will always be 1.
+  # v1.13+ Colour (RGB) is only supported for colourable particles such as redstone
   particle:
-    name: CRIMSON_SPORE
+    name: REDSTONE
     amount: 1000
+    speed: 1
+    color:
+      red: 224
+      green: 128
+      blue: 64
   # [OPTIONAL] The sound that can be used are listed on the following website.
   # https://jd.papermc.io/paper/1.16/org/bukkit/Sound.html
   # The volume if not specified will always be 1.0. Range: 0.0 -> 1.0
@@ -99,6 +109,9 @@ GOLD_ORE:
   timeToRemove: 500
   display-name: ""
   lore: []
+  particle:
+    name: CRIMSON_SPORE
+    amount: 750
   custom-drop:
     reward: ""
     min: 1
@@ -106,6 +119,7 @@ GOLD_ORE:
     exp:
       type: lvl
       amount: 2
+    durability: 3
   tool-required:
     default:
       - NETHERITE_PICKAXE;Netherite Pickaxe
@@ -128,6 +142,7 @@ COAL_ORE:
 
 NETHER_WART:
   replace-block: AIR
+  permission: sbr.nether_wart
   delay: 50
   enchantments:
     - mending;1
