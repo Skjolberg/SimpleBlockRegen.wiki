@@ -4,8 +4,8 @@ This file should not be touched under any circumstances at least with the server
 
 ```json
 {"Regions": {"test": {
-   "Min": "Lobby;-59.0;-61.0;-58.0",
-   "Max": "Lobby;-54.0;-59.0;-53.0",
+   "Min": "Lobby;-59;-61;-58",
+   "Max": "Lobby;-54;-59;-53",
    "Blocks": [],
    "Mode": "DEFAULT"
 }}}
