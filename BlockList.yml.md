@@ -37,6 +37,7 @@ DIAMOND_ORE:
   # Default: 300
   timeToRemove: 300
   # [OPTIONAL] Drops mined items directly into the inventory
+  # Default: false
   drop-inventory: true
   # [REQUIRED/OPTIONAL] Drops items as it would naturally, the option to set custom rewards would not work with this feature enabled of
   # course.
@@ -45,6 +46,7 @@ DIAMOND_ORE:
   # [OPTIONAL] Enchantments and levels needed to mine a block. The IDs of the enchantments can be found in the following
   # link, the IDs change to the usual ones, which read carefully before putting any minecraft ID.
   # https://jd.papermc.io/paper/1.16/org/bukkit/enchantments/Enchantment.html
+  # Default: Enchantments are not necessary to break blocks
   enchantments:
     - unbreaking;3
     - fortune;3
@@ -54,6 +56,7 @@ DIAMOND_ORE:
   # The amount if not specified will always be 500.
   # The speed if not specified will always be 1.
   # v1.13+ Colour (RGB) is only supported for colourable particles such as redstone
+  # Default: No particles shall be released
   particle:
     name: REDSTONE
     amount: 1000
@@ -65,12 +68,15 @@ DIAMOND_ORE:
   # [OPTIONAL] The sound that can be used are listed on the following website.
   # https://jd.papermc.io/paper/1.16/org/bukkit/Sound.html
   # The volume if not specified will always be 1.0. Range: 0.0 -> 1.0
+  # Default: There will be no sound when breaking a block
   sound:
     name: ITEM_BOTTLE_FILL
     volume: 1.0
   # [OPTIONAL]
+  # Default: Vanilla display name to be used (material name)
   display-name: "&a&lRocky"
   # [OPTIONAL]
+  # Default: Vanilla lore to be used (empty)
   lore:
     - "&cThis is a"
     - "&aDescription"
@@ -78,12 +84,15 @@ DIAMOND_ORE:
   custom-drop:
     # [OPTIONAL] Item that is dropped when the block is mined. If you do not want to give reward, simply do not set this
     # value or set it to empty.
+    # Default: No items will be received when the block is broken
     reward: DIAMOND
     # Minimum and maximum amount to be given at random. If there is no reward set, these values will be ignored.
+    # Defaul: 0
     min: 1
     max: 4
     # [OPTIONAL] Experience the player will receive. The player can receive 2 types of experience, experience as such or experience
-    # in levels. If the type is null, you will receive no experience.
+    # in levels.
+    # Default: No experience will be given
     # Type: exp / lvl
     exp:
       type: exp
@@ -94,6 +103,7 @@ DIAMOND_ORE:
   # In case of using MMOItems, you must specify the "TYPE" first and then the "ID" as shown in this example
   # In case of using Vanilla tools, you can put the name of the tool only or put another value as in the example which
   # would be the name to rename. It can also be broken by hand with "HAND"
+  # Defaul: No tool is needed to break a block
   tool-required:
     mmoitems:
       - TOOL;STEEL_PICKAXE
@@ -102,6 +112,7 @@ DIAMOND_ORE:
   # [OPTIONAL] Execute commands per mined block. If you don't want to use this option, delete it or type [] after ":".
   # You can execute the commands as Console, Player and OP. Using commands as OP can be risky, so it is recommended to
   # use the console or player to a greater extent.
+  # Default: No command will be executed
   commands:
     - '[CONSOLE] eco give %player% 15000'
     - '[PLAYER] help'
