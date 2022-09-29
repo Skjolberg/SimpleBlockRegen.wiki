@@ -6,6 +6,9 @@ In case of using Vanilla tools you can add only the tool or put followed by ";" 
 
 For both MMOItems and Vanilla tools it is the same configuration, only the path changes, which is tool-required.mmoitems or tool-required.default
 
+[REQUIRED]: Means that this option is required for it to work.
+[OPTIONAL]: Means that it does not matter if any value is not specified in this option, it can be ignored and not set.
+
 ```yaml
 ##############
 ## MMOItems ##
@@ -13,25 +16,31 @@ For both MMOItems and Vanilla tools it is the same configuration, only the path 
 
 # Mined block
 DIAMOND_ORE:
-  # [REQUIRED] Temporary replacement
+  # [OPTIONAL] Temporary replacement. If not specified, it will always be "STONE"
+  # Default: STONE
   replace-block: STONE
   # [OPTIONAL] Permission required
   permission: sbr.user
-  # [OPTIONAL] If not set, the default will be "DEFAULT"
+  # [OPTIONAL]
   # Random o default regeneration
+  # Whether the mined block will be regenerated in a random location in the region or in the same location.
+  # Default: DEFAULT
   # Mode: RANDOM / DEFAULT
   mode: RANDOM
-  # [REQUIRED] Time to wait until the mined block is replenished again (seconds)
+  # [REQUIRED] Time to wait until the mined block is replenished again (seconds).
+  # This value will always be 200 if not specified or set to 0.
+  # Default: 200
   delay: 200
   # [REQUIRED/OPTIONAL] Depending on the mode of use it is required or optional. If you use random regeneration,
   # you need to set a time to remove.
-  # The amount of time to wait before regenerating the block back to a random location when it is not mined
+  # The amount of time to wait before regenerating the block back to a random location when it is not mined.
+  # Default: 300
   timeToRemove: 300
   # [OPTIONAL] Drops mined items directly into the inventory
   drop-inventory: true
-  # Drops items as it would naturally, the option to set custom rewards would not work with this feature enabled of
-  # course. If you enable this option then you can leave the delay, reward and min/max as they are or simply
-  # remove them to have less text.
+  # [REQUIRED/OPTIONAL] Drops items as it would naturally, the option to set custom rewards would not work with this feature enabled of
+  # course.
+  # Default: false
   drop-naturally: true
   # [OPTIONAL] Enchantments and levels needed to mine a block. The IDs of the enchantments can be found in the following
   # link, the IDs change to the usual ones, which read carefully before putting any minecraft ID.
