@@ -4,6 +4,8 @@ It is as simple as for MMOitems you enter the tool TYPE and followed with ";" yo
 
 In case of using Vanilla tools you can add only the tool or put followed by ";" any name that will be shown in the message that shows the user when needing a tool.
 
+For both MMOItems and Vanilla tools it is the same configuration, only the path changes, which is tool-required.mmoitems or tool-required.default
+
 ```yaml
 ##############
 ## MMOItems ##
