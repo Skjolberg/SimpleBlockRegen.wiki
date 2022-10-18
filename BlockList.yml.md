@@ -10,10 +10,6 @@ For both MMOItems and Vanilla tools it is the same configuration, only the path 
 [OPTIONAL]: Means that it does not matter if any value is not specified in this option, it can be ignored and not set.
 
 ```yaml
-##############
-## MMOItems ##
-##############
-
 # Mined block
 DIAMOND_ORE:
   # [OPTIONAL] Temporary replacement. If not specified, it will always be "STONE"
@@ -99,28 +95,22 @@ DIAMOND_ORE:
       amount: 7
     # [OPTIONAL] Durability that will subtract from current
     durability: 1
-  # [OPTIONAL] Tool for mining | This configuration can be used by the Vanilla or MMOItems tools. (See Vanilla example below)
-  # In case of using MMOItems, you must specify the "TYPE" first and then the "ID" as shown in this example
-  # In case of using Vanilla tools, you can put the name of the tool only or put another value as in the example which
-  # would be the name to rename. It can also be broken by hand with "HAND"
+  # [OPTIONAL] Tool for mining | This configuration can be used by the Vanilla or MMOItems tools.
+  # Add the ID of the tool either from Vanilla or MMOItems and followed by ";" put a custom name that will be shown in
+  # messages to the player, it is not necessary to put a custom name, in case it is not put the ID will be shown to the player.
   # Defaul: No tool is needed to break a block
   tool-required:
-    mmoitems:
-      - TOOL;STEEL_PICKAXE
-      - SWORD;STORN_SWORD
-      - HAND
+    - STEEL_PICKAXE;Steel Pickaxe
+    - STORN_SWORD
+    - HAND
   # [OPTIONAL] Execute commands per mined block. If you don't want to use this option, delete it or type [] after ":".
   # You can execute the commands as Console, Player and OP. Using commands as OP can be risky, so it is recommended to
   # use the console or player to a greater extent.
   # Default: No command will be executed
   commands:
-    - '[CONSOLE] eco give %player% 15000'
+    - '[CONSOLE] say Player %player% will be rewarded with 15000$'
     - '[PLAYER] help'
     - '[OP] eco give %player% 15000'
-
-##############
-## Vanilla ###
-##############
 
 GOLD_ORE:
   replace-block: BRICKS
@@ -143,12 +133,11 @@ GOLD_ORE:
       amount: 2
     durability: 3
   tool-required:
-    default:
-      - NETHERITE_PICKAXE;Netherite Pickaxe
-      - IRON_PICKAXE
-      - HAND
+    - NETHERITE_PICKAXE;Netherite Pickaxe
+    - IRON_PICKAXE
+    - HAND
   commands:
-    - '[CONSOLE] eco give %player% 15000'
+    - '[CONSOLE] say Player %player% will be rewarded with 15000$'
     - '[PLAYER] help'
     - '[OP] eco give %player% 15000'
 
@@ -158,9 +147,6 @@ COAL_ORE:
   delay: 50
   particle:
     name: TOTEM
-  tool-required:
-    default:
-      - HAND
 
 NETHER_WART:
   replace-block: AIR
@@ -176,8 +162,7 @@ NETHER_WART:
     max: 64
     durability: 3
   tool-required:
-    default:
-      - HAND
+    - HAND
 ```
 
 
