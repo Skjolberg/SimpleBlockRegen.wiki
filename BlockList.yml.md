@@ -1,8 +1,4 @@
-There are 2 types of configurations per block, the configuration is the same but only the tool required when mining changes, below you can see the difference between one use or the other.
-
-It is as simple as for MMOitems you enter the tool TYPE and followed with ";" you write the ID. 
-
-In case of using Vanilla tools you can add only the tool or put followed by ";" any name that will be shown in the message that shows the user when needing a tool.
+In case of using Vanilla tools you can add only the tool or put followed by ";" any name that will be displayed in the message that shows the user when he needs a tool. In the case of MMOItems it is the same, you must set the tool ID, and you can add a custom name that will be displayed in the messages.
 
 [REQUIRED]: Means that this option is required for it to work.
 [OPTIONAL]: Means that it does not matter if any value is not specified in this option, it can be ignored and not set.
@@ -25,7 +21,7 @@ DIAMOND_ORE:
   # This value will always be 200 if not specified or set to 0.
   # Default: 200
   delay: 200
-  # The age of the block (growth)
+  # [OPTIONAL] The age of the block (growth)
   # Placing: Age at which the block is to be established
   # Breaking: Age at which the block can be broken
   # This only works with crops. (WHEAT, POTATOES, CARROTS, PUMPKIN_STEM, MELON_STEM...)
