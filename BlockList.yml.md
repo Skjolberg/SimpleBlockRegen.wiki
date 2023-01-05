@@ -27,7 +27,11 @@ DIAMOND_ORE:
   # This only works with crops. (WHEAT, POTATOES, CARROTS, PUMPKIN_STEM, MELON_STEM...)
   # Remember that the names depend on the version of Minecraft you are using.
   # Block ages: https://minecraft.fandom.com/wiki/Block_states
-  # If it is set in a block that does not grow, it will be ignored. 
+  # If it is set in a block that does not grow, it will be ignored.
+  # This function is tricky if used with the random mode, a problem that can happen is that you set a "timeToRemove" of
+  # 30 seconds, a "placing" of 0 and a "breaking" of 7, this would always be regenerating in a random location because
+  # in 30 seconds the crop does not grow from 0 to 7. There are also other problems that can occur, the optimal and
+  # recommended function is to use it with the default mode.
   # Default: 0
   age:
     placing: 0
