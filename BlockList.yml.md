@@ -27,6 +27,17 @@ DIAMOND_ORE:
   # This value will always be 200 if not specified or set to 0.
   # Default: 200
   delay: 200
+  # The age of the block (growth)
+  # Placing: Age at which the block is to be established
+  # Breaking: Age at which the block can be broken
+  # This only works with crops. (WHEAT, POTATOES, CARROTS, PUMPKIN_STEM, MELON_STEM...)
+  # Remember that the names depend on the version of Minecraft you are using.
+  # Block ages: https://minecraft.fandom.com/wiki/Block_states
+  # If it is set in a block that does not grow, it will be ignored. 
+  # Default: 0
+  age:
+    placing: 0
+    breaking: 7
   # [REQUIRED/OPTIONAL] Depending on the mode of use it is required or optional. If you use random regeneration,
   # you need to set a time to remove.
   # The amount of time to wait before regenerating the block back to a random location when it is not mined.
@@ -142,27 +153,32 @@ GOLD_ORE:
     - '[OP] eco give %player% 15000'
 
 COAL_ORE:
-  replace-block: DIORITE
+  replace-block: ANDESITE
   drop-naturally: true
   delay: 50
   particle:
     name: TOTEM
 
-NETHER_WART:
+WHEAT:
   replace-block: AIR
-  permission: sbr.nether_wart
-  delay: 50
+  drop-naturally: true
+  delay: 3
+  age:
+    placing: 0
+    breaking: 7
+
+MELON_STEM:
+  replace-block: AIR
+  delay: 30
   enchantments:
-    - mending;1
-  sound:
-    name: ENTITY_ZOMBIFIED_PIGLIN_DEATH
+    - fortune;1
   custom-drop:
-    reward: NETHER_WART
-    min: 32
-    max: 64
+    reward: DIORITE
+    min: 4
+    max: 8
     durability: 3
   tool-required:
-    - HAND
+    - DIAMOND_PICKAXE
 ```
 
 
