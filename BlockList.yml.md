@@ -89,25 +89,31 @@ DIAMOND_ORE:
   custom-drop:
     # [OPTIONAL] Item that is dropped when the block is mined. If you do not want to give reward, simply do not set this
     # value or set it to empty.
-    # Default: No items will be received when the block is broken
+    # Default: No items will con decimales para una mejor presiciónbe received when the block is broken
     reward: DIAMOND
     # Minimum and maximum amount to be given at random. If there is no reward set, these values will be ignored.
-    # Defaul: 0
+    # Default: 0
     min: 1
     max: 4
+    # [OPTIONAL] Probability of the item being dropped (0.00 to 1.00, with decimals for better accuracy)
+    # Default: 1.00
+    probability: 0.06
     # [OPTIONAL] Experience the player will receive. The player can receive 2 types of experience, experience as such or experience
     # in levels.
     # Default: No experience will be given
     # Type: exp / lvl
+    # Probability: Probability of the exp being dropped (0.00 to 1.00, with decimals for better accuracy)
+    # If the probability is not established, it will always be 1.00 = 100%
     exp:
       type: exp
       amount: 7
+      probability: 0.74
     # [OPTIONAL] Durability that will subtract from current
     durability: 1
   # [OPTIONAL] Tool for mining | This configuration can be used by the Vanilla or MMOItems tools.
   # Add the ID of the tool either from Vanilla or MMOItems and followed by ";" put a custom name that will be shown in
   # messages to the player, it is not necessary to put a custom name, in case it is not put the ID will be shown to the player.
-  # Defaul: No tool is needed to break a block
+  # Default: No tool is needed to break a block
   tool-required:
     - STEEL_PICKAXE;Steel Pickaxe
     - STORN_SWORD
@@ -137,6 +143,7 @@ GOLD_ORE:
     reward: ""
     min: 1
     max: 4
+    probability: 0.87
     exp:
       type: lvl
       amount: 2
@@ -174,6 +181,7 @@ MELON_STEM:
     reward: DIORITE
     min: 4
     max: 8
+    probability: 0.67
     durability: 3
   tool-required:
     - DIAMOND_PICKAXE
