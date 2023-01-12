@@ -13,6 +13,11 @@ Arguments are required or optional, depending on the character:
 
 ***
 
+`- sbr dump`
+<p>Run a dump with plugin and server information to analyze errors (this is to facilitate support if required).</p>
+
+***
+
 `- sbr region list <page>`
 <p>Displays existing regions</p>
 
@@ -29,6 +34,11 @@ To add or remove blocks you can use a wooden shovel to hit the blocks in the reg
 
 `- sbr region set/remove <region>`
 <p>Establish a region</p>
+
+***
+
+`- sbr region pos1/pos2`
+<p>Sets the selection of the region to be created</p>
 
 ***
 
