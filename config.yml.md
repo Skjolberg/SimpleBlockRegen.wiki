@@ -11,9 +11,16 @@ Check-Updates: true
 
 # Do not change this value unless you know what you are doing
 # LOWEST, LOW, NORMAL, HIGH, HIGHEST, MONITOR
-BlockBreak-Event-Priority: HIGHEST
-BlockPlace-Event-Priority: HIGHEST
-PlayerInteract-Event-Priority: HIGHEST
+BlockBreak-Event-Priority: LOWEST
+BlockPlace-Event-Priority: LOWEST
+PlayerInteract-Event-Priority:
+  # The use of the wood axe is to create regions, this event is registered in case WorldEdit is not on the server,
+  # if WorldEdit is on your server, this option is ignored.
+  Axe: LOWEST
+  # This event is used to add or remove blocks in the region's whitelist.
+  Shovel: LOWEST
+BlockFade-Event-Priority: LOWEST
+EntityChangeBlock-Event-Priority: LOWEST
 
 # Whitelist - Enabled worlds for SimpleBlockRegen
 Worlds:
@@ -21,14 +28,23 @@ Worlds:
   - world
 
 # Maximum blocks to be regenerated per second
-MaxBlocksPerTick: 2
+MaxBlocksPerTick: 3
+
+# Maximum number of attempts to search for a safe and random location in a region.
+# This in very small regions where there are many BlockList blocks, it may happen that it does not find a safe location
+# and the server may crash by entering an infinite loop, this should not happen in regions where half of the blocks in
+# that region that are BlockList enabled are less than half of the total blocks in that region, The case is that it is
+# not very advisable to put an amount of enabled BlockList blocks close to half of the total of a region, because it
+# would take more time to search for a safe location and slows down the server, it can also happen to reach the limit
+# of maximum attempts to search for a safe location and the regeneration is automatically canceled.
+MaximumAttempts: 25
 
 # This allows custom event hooks to always be enabled in case you want to enable such a plugin at any time. Otherwise,
 # they will not register unless you set the hook to true at server startup.
 # For example, if you use GriefPrevention and the region created is in a GriefPrevention claim, you don't need to enable
 # this option, you just set GriefPrevention to true and SBR will not register the Towny event or any other available hook.
 # Available: GriefPrevention, Towny.
-HooksEventsAlwaysRegistered: false
+HooksEventsAlwaysRegistered: true
 
 ###########
 # Storage #
@@ -77,12 +93,10 @@ Disable-Other-Break-Region: true
 # Set to true if using SBR regions in WG zones
 WorldGuard: false
 
-# Enable only if MMOItems is used and you use MMOItems tools, otherwise disable it
-MMOItems: false
-
-# Set to true if using SBR regions in GriefPrevention claims. GriefPrevention has a custom event, to toggle between 
+# Set to true if using SBR regions in GriefPrevention claims. GriefPrevention has a custom event, to toggle between
 # true or false you need to restart the server with true or have HooksEventsAlwaysRegistered enabled.
 # This is to avoid logging events that are not going to be used
+# +v1.13
 GriefPrevention: false
 
 # Set to true if using SBR regions in GriefDefender claims
