@@ -15,7 +15,7 @@
 
 ## Developers
 - [Using the API](https://github.com/Skjolberg/SimpleBlockRegen/wiki/Using-the-API)
-- [Region](https://github.com/Skjolberg/SimpleBlockRegen/wiki/RegionAPI)
-- [Regeneration](https://github.com/Skjolberg/SimpleBlockRegen/wiki/Regeneration)
-- [BlockList](https://github.com/Skjolberg/SimpleBlockRegen/wiki/BlockList)
-** [ByPass](https://github.com/Skjolberg/SimpleBlockRegen/wiki/ByPass)
+  * [Region](https://github.com/Skjolberg/SimpleBlockRegen/wiki/RegionAPI)
+  * [Regeneration](https://github.com/Skjolberg/SimpleBlockRegen/wiki/Regeneration)
+  * [BlockList](https://github.com/Skjolberg/SimpleBlockRegen/wiki/BlockList)
+  * [ByPass](https://github.com/Skjolberg/SimpleBlockRegen/wiki/ByPass)
