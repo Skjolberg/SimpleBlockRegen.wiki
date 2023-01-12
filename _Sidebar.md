@@ -11,11 +11,11 @@
 
 ## Modes of use
 - [Without dependencies](https://github.com/Skjolberg/SimpleBlockRegenPlugin/wiki/Without-dependencies)
-- [WorldGuard/WorldEdit](https://github.com/Skjolberg/SimpleBlockRegenPlugin/wiki/Region)
+- [WorldGuard/WorldEdit](https://github.com/Skjolberg/SimpleBlockRegenPlugin/wiki/Regions)
 
 ## Developers
 - [Using the API](https://github.com/Skjolberg/SimpleBlockRegen/wiki/Using-the-API)
-  * [Region](https://github.com/Skjolberg/SimpleBlockRegen/wiki/RegionAPI)
+  * [Region](https://github.com/Skjolberg/SimpleBlockRegen/wiki/Region)
   * [Regeneration](https://github.com/Skjolberg/SimpleBlockRegen/wiki/Regeneration)
   * [BlockList](https://github.com/Skjolberg/SimpleBlockRegen/wiki/BlockList)
   * [ByPass](https://github.com/Skjolberg/SimpleBlockRegen/wiki/ByPass)
