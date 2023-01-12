@@ -10,7 +10,7 @@
 - [Regions.json](https://github.com/Skjolberg/SimpleBlockRegenPlugin/wiki/Regions.json)
 
 ## Modes of use
-- [Without dependencies](https://github.com/Skjolberg/SimpleBlockRegenPlugin/wiki/Without-dependencies)
+- [Without dependencies](https://github.com/Skjolberg/SimpleBlockRegenPlugin/wiki/Dedicated-world)
 - [WorldGuard/WorldEdit](https://github.com/Skjolberg/SimpleBlockRegenPlugin/wiki/Regions)
 
 ## Developers
