@@ -9,7 +9,7 @@
 - [Config.yml](https://github.com/Skjolberg/SimpleBlockRegenPlugin/wiki/config.yml)
 - [Regions.json](https://github.com/Skjolberg/SimpleBlockRegenPlugin/wiki/Regions.json)
 
-## Modes of use
+## How to use
 - [Dedicated world](https://github.com/Skjolberg/SimpleBlockRegenPlugin/wiki/Dedicated-world)
 - [WorldGuard/WorldEdit](https://github.com/Skjolberg/SimpleBlockRegenPlugin/wiki/Regions)
 
