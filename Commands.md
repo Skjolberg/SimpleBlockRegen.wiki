@@ -8,13 +8,8 @@ Arguments are required or optional, depending on the character:
 
 ## Commands:
 
-`- sbr reload`
-<p>Reload the plugin</p>
-
-***
-
-`- sbr region set/remove <region>`
-<p>Establish a region</p>
+`- sbr bypass`
+<p>Allows you to break and place blocks in a region. (If a block is regenerating and is removed, it is deleted from the regeneration.</p>
 
 ***
 
@@ -32,8 +27,13 @@ To add or remove blocks you can use a wooden shovel to hit the blocks in the reg
 
 ***
 
-`- sbr bypass`
-<p>Allows you to break and place blocks in a region. (If a block is regenerating and is removed, it is deleted from the regeneration.</p>
+`- sbr region set/remove <region>`
+<p>Establish a region</p>
+
+***
+
+`- sbr reload`
+<p>Reload the plugin</p>
 
 ***
 
