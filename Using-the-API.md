@@ -1,3 +1,5 @@
+You can find the latest version of the SBR API by [clicking here](https://github.com/Skjolberg/SimpleBlockRegenAPI)
+
 ## How to include the API:
 Maven:
 ```xml
