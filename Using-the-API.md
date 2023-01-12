@@ -1,1 +1,38 @@
-fhfgh
+## How to include the API:
+Maven:
+```xml
+<repositories>
+    <repository>
+        <id>jitpack.io</id>
+        <url>https://jitpack.io</url>
+    </repository>
+</repositories>
+
+<dependencies>
+    <dependency>
+        <groupId>com.github.Skjolberg</groupId>
+        <artifactId>SimpleBlockRegenAPI</artifactId>
+        <version>0.1.1</version>
+        <scope>provided</scope>
+    </dependency>
+</dependencies>
+```
+Gradle (groovy):
+```groovy
+repositories {
+    maven { url 'https://jitpack.io' }
+}
+dependencies {
+    compileOnly "com.github.Skjolberg:SimpleBlockRegenAPI:0.1.1"
+}
+```
+Gradle (kotlin):
+```kotlin
+repositories {
+    maven("https://jitpack.io")
+}
+dependencies {
+    compileOnly("com.github.Skjolberg:SimpleBlockRegenAPI:0.1.1")
+}
+```
+
