@@ -18,4 +18,4 @@
 - [Region](https://github.com/Skjolberg/SimpleBlockRegen/wiki/RegionAPI)
 - [Regeneration](https://github.com/Skjolberg/SimpleBlockRegen/wiki/Regeneration)
 - [BlockList](https://github.com/Skjolberg/SimpleBlockRegen/wiki/BlockList)
-- [ByPass](https://github.com/Skjolberg/SimpleBlockRegen/wiki/ByPass)
+* [ByPass](https://github.com/Skjolberg/SimpleBlockRegen/wiki/ByPass)
