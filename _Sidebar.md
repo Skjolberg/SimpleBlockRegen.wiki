@@ -12,3 +12,6 @@
 ## Modes of use
 - [Without dependencies](https://github.com/Skjolberg/SimpleBlockRegenPlugin/wiki/Without-dependencies)
 - [WorldGuard/WorldEdit](https://github.com/Skjolberg/SimpleBlockRegenPlugin/wiki/Region)
+
+## Developers
+- [Using the API](https://github.com/Skjolberg/SimpleBlockRegen/wiki/Using-the-API)
