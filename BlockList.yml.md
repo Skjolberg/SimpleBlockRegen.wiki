@@ -166,6 +166,7 @@ COAL_ORE:
   commands:
     - '0.25;[CONSOLE] say Player %player% will be rewarded with 15000$'
     - '0.25;[CONSOLE] eco give %player% 15000'
+    - '[CONSOLE] say Block mined!'
 
 WHEAT:
   replace-block: AIR
