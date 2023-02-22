@@ -163,6 +163,9 @@ COAL_ORE:
   delay: 50
   particle:
     name: TOTEM
+  commands:
+    - '0.25;[CONSOLE] say Player %player% will be rewarded with 15000$'
+    - '0.25;[CONSOLE] eco give %player% 15000'
 
 WHEAT:
   replace-block: AIR
