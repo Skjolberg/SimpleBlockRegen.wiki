@@ -44,8 +44,7 @@ DIAMOND_ORE:
   # [OPTIONAL] Drops mined items directly into the inventory
   # Default: false
   drop-inventory: true
-  # [REQUIRED/OPTIONAL] Drops items as it would naturally, the option to set custom rewards would not work with this feature enabled of
-  # course.
+  # [REQUIRED/OPTIONAL] Drops items as it would naturally
   # Default: false
   drop-naturally: true
   # [OPTIONAL] Enchantments and levels needed to mine a block. The IDs of the enchantments can be found in the following
@@ -85,7 +84,7 @@ DIAMOND_ORE:
   lore:
     - "&cThis is a"
     - "&aDescription"
-  # These options will only work if drop-naturally is false.
+  # Custom options
   custom-drop:
     # [OPTIONAL] Item that is dropped when the block is mined. If you do not want to give reward, simply do not set this
     # value or set it to empty.
@@ -96,7 +95,7 @@ DIAMOND_ORE:
     min: 1
     max: 4
     # [OPTIONAL] Probability of the item being dropped (0.00 to 1.00, with decimals for better accuracy)
-    # Default: 1.00
+    # Default: 0.00
     probability: 0.06
     # [OPTIONAL] Experience the player will receive. The player can receive 2 types of experience, experience as such or experience
     # in levels.
