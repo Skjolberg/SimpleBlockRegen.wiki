@@ -52,8 +52,8 @@ DIAMOND_ORE:
   # https://jd.papermc.io/paper/1.16/org/bukkit/enchantments/Enchantment.html
   # Default: Enchantments are not necessary to break blocks
   enchantments:
-    - unbreaking;3
-    - fortune;3
+    - DURABILITY;3
+    - LOOT_BONUS_BLOCKS;3
   # [OPTIONAL] Particles depend on each version, there are versions like 1.8 that do not have certain particles that
   # 1.13+ versions have.
   # Particles: https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/Particle.html
@@ -95,7 +95,8 @@ DIAMOND_ORE:
     min: 1
     max: 4
     # [OPTIONAL] Probability of the item being dropped (0.00 to 1.00, with decimals for better accuracy)
-    # Default: 0.00
+    # If you want only natural drop, you should set this option to 0 to ignore custom dropping.
+    # Default: 1.00
     probability: 0.06
     # [OPTIONAL] Experience the player will receive. The player can receive 2 types of experience, experience as such or experience
     # in levels.
@@ -179,7 +180,7 @@ MELON_STEM:
   replace-block: AIR
   delay: 30
   enchantments:
-    - fortune;1
+    - LOOT_BONUS_BLOCKS;1
   custom-drop:
     reward: DIORITE
     min: 4
