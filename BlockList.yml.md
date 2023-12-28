@@ -47,6 +47,9 @@ DIAMOND_ORE:
   # [REQUIRED/OPTIONAL] Drops items as it would naturally
   # Default: false
   drop-naturally: true
+  # [OPTIONAL] It works for both naturally and custom dropped items.
+  # Default: false
+  glow: true
   # [OPTIONAL] Enchantments and levels needed to mine a block. The IDs of the enchantments can be found in the following
   # link, the IDs change to the usual ones, which read carefully before putting any minecraft ID.
   # https://jd.papermc.io/paper/1.16/org/bukkit/enchantments/Enchantment.html
