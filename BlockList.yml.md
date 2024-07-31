@@ -99,14 +99,14 @@ DIAMOND_ORE:
     max: 4
     # [OPTIONAL] Probability of the item being dropped (0.00 to 1.00, with decimals for better accuracy)
     # If you want only natural drop, you should set this option to 0 to ignore custom dropping.
-    # Default: 1.00
+    # Default: 0.00
     probability: 0.06
     # [OPTIONAL] Experience the player will receive. The player can receive 2 types of experience, experience as such or experience
     # in levels.
     # Default: No experience will be given
     # Type: exp / lvl
     # Probability: Probability of the exp being dropped (0.00 to 1.00, with decimals for better accuracy)
-    # If the probability is not established, it will always be 1.00 = 100%
+    # If the probability is not established, it will always be 0.00 = 0%
     exp:
       type: exp
       amount: 7
